@@ -1,10 +1,6 @@
 <div align="center">
 
-# ¡Hola! Soy Jairon K. Ojeda S. 👋
-
-### Estadístico | Asesor de Tesis e Investigación | Data Analytics
-
-**Transformando datos en conocimientos, y conocimientos en buenas decisiones.**
+![Jairon K. Ojeda S. — Estadístico | Asesor de Tesis e Investigación | Data Analytics](assets/banner.svg)
 
 [![Website](https://img.shields.io/badge/Web-jaironojeda.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jaironojeda.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jairon%20Ojeda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jairon-ojeda)
@@ -19,6 +15,7 @@
 - 📊 **Licenciado en Estadística** por la Universidad Nacional de Piura (COESPE N.º 1706)
 - 🔎 Ayudo a **investigadores y organizaciones** a transformar datos complejos en decisiones estratégicas
 - 🎯 Especializado en **asesoría de tesis**, **modelamiento estadístico** y **analítica de datos**
+- 🔭 Actualmente: pronóstico de series de tiempo con **SARIMA + redes neuronales (LSTM)** aplicado a la agroindustria
 - 📍 Piura, Perú · Fundador de **JKOS Data & Research**
 
 ## 💼 ¿En qué puedo ayudarte?
@@ -45,15 +42,6 @@
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![Quarto](https://img.shields.io/badge/Quarto-4B95D1?style=for-the-badge&logo=quarto&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-## 📈 Estadísticas de GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaironkevin&show_icons=true&theme=default&hide_border=true&locale=es)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jaironkevin&layout=compact&hide_border=true&locale=es)
 
 </div>
 
