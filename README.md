@@ -16,7 +16,7 @@
 - 🔎 Ayudo a **investigadores y organizaciones** a transformar datos complejos en decisiones estratégicas
 - 🎯 Especializado en **asesoría de tesis**, **modelamiento estadístico** y **analítica de datos**
 - 🔭 Actualmente: pronóstico de series de tiempo con **SARIMA + redes neuronales (LSTM)** aplicado a la agroindustria
-- 📍 Piura, Perú · Fundador de **JKOS Data & Research**
+- 📍 Piura, Perú.
 
 ## 💼 ¿En qué puedo ayudarte?
 
